@@ -1,20 +1,20 @@
 Source: gst-droid
 Priority: optional
-Maintainer: Adam Boardman <adamboardman@gmail.com>
+Maintainer: Bardia Moshiri <bardia@furilabs.com>
 XSBC-Original-Maintainer: Bhushan Shah <bhush94@gmail.com>
-Build-Depends: debhelper (>= 9),
+Build-Depends: debhelper-compat (= 13),
                dh-autoreconf,
                libdroidmedia-dev (>= 0.20210929.0),
                libexif-dev,
                libgstreamer-plugins-bad1.0-dev,
                libhybris-dev,
                nemo-gstreamer1.0-interfaces-dev (>= 0.20200421.0),
-               meson
-Standards-Version: 4.2.1
+               meson,
+Standards-Version: 4.7.0
 Section: libs
 Homepage: https://github.com/sailfishos/gst-droid/
-Vcs-Git: https://gitlab.com/debian-pm/halium/gst-droid.git
-Vcs-Browser: https://gitlab.com/debian-pm/halium/gst-droid
+Vcs-Git: https://github.com/furilabs/gst-droid.git
+Vcs-Browser: https://github.com/furilabs/gst-droid
 
 Package: gstreamer1.0-droid-dev
 Section: libdevel

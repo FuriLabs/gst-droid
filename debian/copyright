@@ -13,6 +13,7 @@ License: GPL-2+
 
 Files: debian/*
 Copyright: 2017, Bhushan Shah <bshah@kde.org>
+           2025, Bardia Moshiri <bardia@furilabs.com>
 License: GPL-2+
 
 Files: common/m4/*
